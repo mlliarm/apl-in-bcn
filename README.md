@@ -1,8 +1,10 @@
 # APL ∊ BCN
 
+**The four meetups from 2021 and 2022 are [archived here](meetings.md), with videos, slides and notes. No new meetups are scheduled at the moment.**
+
 ## What
 - This is the website of the APLjk user group in Barcelona, Spain.
-- The gatherings will be held online (YouTube) for the time being.
+- The gatherings were held online, on YouTube.
 
 ## Info
 - *Birthday*: `2021-11-30`
@@ -25,11 +27,10 @@
 ##  About the meetings
 
 a) General
-- They'll take place once `every 2-3 months`.
+- Introductions to APL and J.
 
 b) Historical APL paper reading
-- They'll take place once `every 1-3 months`.
-- The purpose will be to pick one important paper from the minds of the APL world, study it individually and get together to discuss and try to understand the important ideas inside it.
+- The purpose was to pick one important paper from the minds of the APL world, study it individually and get together to discuss and try to understand the important ideas inside it.
 
 ## More info
 - Wiki: [APL_(programming_language)](https://en.wikipedia.org/wiki/APL_(programming_language))
