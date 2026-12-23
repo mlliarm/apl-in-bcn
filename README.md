@@ -4,7 +4,7 @@
 
 ## What
 - This is the website of the APLjk user group in Barcelona, Spain.
-- The gatherings were held online, on YouTube.
+- The gatherings were held online, on Zoom. The recordings are on [YouTube](https://www.youtube.com/channel/UC-vM_TkZTA9-nyCEuOvrI6A).
 
 ## Info
 - *Birthday*: `2021-11-30`
