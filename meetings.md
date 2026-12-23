@@ -1,7 +1,7 @@
 # List of meetings
 
 ## What
-- Here you'll find details for each (live or not) YouTube presentation that took or will take place.
+- Here you'll find details for each YouTube presentation that took place.
 
 ## YouTube Channel
 - [https://www.youtube.com/channel/UC-vM_TkZTA9-nyCEuOvrI6A](https://www.youtube.com/channel/UC-vM_TkZTA9-nyCEuOvrI6A).
